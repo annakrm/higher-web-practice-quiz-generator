@@ -60,5 +60,6 @@ npm run preview
 yarn preview
 ```
 
-Ссылка на репозиторий:
-Выполнила: Кармызова Анна Сергеевна, 1 курс
+Ссылка на репозиторий: <https://github.com/annakrm/higher-web-practice-quiz-generator>
+
+Выполнила: Кармызова Анна Сергеевна, 1 курс магистратуры "ФиБ"
