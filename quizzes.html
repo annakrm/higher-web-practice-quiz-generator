@@ -1,18 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ваши квизы</title>
-    <link
-      rel="stylesheet"
-      href="./css/pages/quizzes.css" />
+    <link rel="stylesheet" href="./css/pages/quizzes.css" />
   </head>
-  <body>
-    <script
-      type="module"
-      src="./js/pages/quizzes.js"></script>
+  <body class="page">
+    <div class="page__wrapper">
+      <header class="header">
+        <div class="header__container">
+          <a class="header__logo" href="./index.html">
+            <img
+              class="header__logo-image"
+              src="./assets/logo.svg"
+              alt="Генератор квизов - главная страница"
+            />
+          </a>
+          <a class="button button--primary header__link" href="./index.html">
+            Добавить квиз
+          </a>
+          <button
+            class="header__burger"
+            type="button"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+          >
+            <img
+              class="header__burger-icon"
+              src="./assets/burger.svg"
+              alt="Открыть меню"
+            />
+          </button>
+        </div>
+
+        <nav class="header__nav">
+          <a class="header__nav-link" href="./index.html">Добавить квиз</a>
+        </nav>
+      </header>
+
+      <main class="content">
+        <section class="quizzes">
+          <div class="quizzes__container quizzes__container--hidden">
+            <h1 class="quizzes__title">Ваши квизы</h1>
+            <ul class="quizzes__list"></ul>
+          </div>
+
+          <div class="empty-state empty-state--hidden">
+            <div class="empty-state__content">
+              <h2 class="empty-state__title">У вас нет сохранённых квизов</h2>
+              <p class="empty-state__description">Но вы можете добавить!</p>
+            </div>
+            <a
+              class="button button--primary empty-state__button"
+              href="./index.html"
+            >
+              Добавить квиз
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__container">
+          <p class="footer__copyright">Учебный проект 2026</p>
+        </div>
+      </footer>
+    </div>
+
+    <template id="quiz-card-template">
+      <li class="card">
+        <div class="card__content">
+          <h2 class="card__title"></h2>
+          <p class="card__description"></p>
+        </div>
+        <div class="card__footer">
+          <span class="card__count"></span>
+          <a class="card__link" href="./quiz.html">Пройти</a>
+        </div>
+      </li>
+    </template>
+
+    <script type="module" src="./js/pages/quizzes.js"></script>
   </body>
 </html>

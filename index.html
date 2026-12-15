@@ -1,18 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Генератор квизов</title>
-    <link
-      rel="stylesheet"
-      href="./css/pages/index.css" />
+    <link rel="stylesheet" href="./css/pages/index.css" />
   </head>
-  <body>
-    <script
-      type="module"
-      src="./js/pages/main.js"></script>
+  <body class="page">
+    <div class="page__wrapper">
+      <header class="header">
+        <div class="header__container">
+          <a class="header__logo" href="./index.html">
+            <img
+              class="header__logo-image"
+              src="./assets/logo.svg"
+              alt="Генератор квизов - главная страница"
+            />
+          </a>
+          <a
+            class="button button--secondary header__link"
+            href="./quizzes.html"
+          >
+            Посмотреть сохранённые квизы
+          </a>
+
+          <button
+            class="header__burger"
+            type="button"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+          >
+            <img
+              class="header__burger-icon"
+              src="./assets/burger.svg"
+              alt="Открыть меню"
+            />
+          </button>
+        </div>
+
+        <nav class="header__nav">
+          <a class="header__nav-link" href="./quizzes.html"
+            >Сохранённые квизы</a
+          >
+        </nav>
+      </header>
+
+      <main class="content">
+        <section class="uploader">
+          <h1 class="uploader__title">Генератор квизов</h1>
+          <p class="uploader__subtitle">Вставьте JSON...</p>
+          <form class="uploader__form">
+            <label class="uploader__label" for="quiz-json"> Ваш JSON </label>
+            <textarea
+              class="uploader__textarea"
+              id="quiz-json"
+              name="quizJson"
+              placeholder='{
+"title": "Placeholder",
+"questions": []
+}'
+            ></textarea>
+            <p class="uploader__error" hidden></p>
+            <button class="button button--primary" type="submit">
+              Сгенерировать
+            </button>
+          </form>
+        </section>
+
+        <div class="toast" role="alert">
+          <span class="toast__icon" aria-hidden="true">❌</span>
+          <p class="toast__title"></p>
+          <p class="toast__message">
+            Проверьте формат данных и попробуйте снова.
+          </p>
+          <button class="button button--secondary" type="button">
+            Попробовать снова
+          </button>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="./js/pages/main.js"></script>
   </body>
 </html>

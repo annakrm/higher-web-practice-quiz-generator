@@ -1,0 +1,21 @@
+.footer {
+  margin: 64px 0;
+}
+
+.footer__container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer__copyright {
+  font-weight: 400;
+  font-size: var(--font-size-md);
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 1200px) {
+  .footer {
+    display: none;
+  }
+}

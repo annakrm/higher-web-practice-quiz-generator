@@ -1,18 +1,136 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Прохождение теста</title>
-    <link
-      rel="stylesheet"
-      href="./css/pages/quiz.css" />
+    <link rel="stylesheet" href="./css/pages/quiz.css" />
   </head>
-  <body>
-    <script
-      type="module"
-      src="./js/pages/quiz.js"></script>
+  <body class="page">
+    <div class="page__wrapper">
+      <header class="header">
+        <div class="header__container">
+          <a class="header__logo" href="./index.html">
+            <img
+              class="header__logo-image"
+              src="./assets/logo.svg"
+              alt="Генератор квизов - главная страница"
+            />
+          </a>
+          <a
+            class="button button--secondary header__link"
+            href="./quizzes.html"
+          >
+            Посмотреть сохранённые квизы
+          </a>
+          <button
+            class="header__burger"
+            type="button"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+          >
+            <img
+              class="header__burger-icon"
+              src="./assets/burger.svg"
+              alt="Открыть меню"
+            />
+          </button>
+        </div>
+
+        <nav class="header__nav">
+          <a class="header__nav-link" href="./quizzes.html"
+            >Сохранённые квизы</a
+          >
+        </nav>
+      </header>
+
+      <main class="content">
+        <section class="quiz" aria-labelledby="quiz-title">
+          <div class="quiz__container">
+            <div class="quiz__header">
+              <h1 class="quiz__title" id="quiz-title"></h1>
+              <p class="quiz__description"></p>
+            </div>
+
+            <div class="quiz__progress">
+              <p class="quiz__step"></p>
+              <div class="progress-bar" role="progressbar" aria-valuenow="0">
+                <div class="progress-bar__fill"></div>
+              </div>
+            </div>
+
+            <form class="quiz__form">
+              <div class="quiz__question-slot"></div>
+              <p class="quiz__feedback quiz__feedback--hidden"></p>
+              <div class="quiz__actions">
+                <button class="button button--primary" type="submit" disabled>
+                  Ответить
+                </button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <div class="quiz__result-slot"></div>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__container">
+          <p class="footer__copyright">Учебный проект 2026</p>
+        </div>
+      </footer>
+    </div>
+
+    <template id="single-question-template">
+      <div class="question" data-type="single">
+        <h3 class="question__text"></h3>
+        <p class="question__hint">Выберите один вариант ответа</p>
+        <div class="question__options"></div>
+      </div>
+    </template>
+
+    <template id="multiple-question-template">
+      <div class="question" data-type="multiple">
+        <h3 class="question__text"></h3>
+        <p class="question__hint">
+          Выберите один или несколько вариантов ответа
+        </p>
+        <div class="question__options"></div>
+      </div>
+    </template>
+
+    <template id="option-template">
+      <label class="option">
+        <input type="radio" name="question" value="" />
+        <span class="option__text"></span>
+      </label>
+      <p class="option__explanation option__explanation--hidden"></p>
+    </template>
+
+    <template id="checkbox-option-template">
+      <label class="option">
+        <input type="checkbox" name="question" value="" />
+        <span class="option__text"></span>
+      </label>
+      <p class="option__explanation option__explanation--hidden"></p>
+    </template>
+
+    <template id="result-template">
+      <div class="result">
+        <h2 class="result__title"></h2>
+        <p class="result__subtitle"></p>
+        <p class="result__description"></p>
+        <div class="result__actions">
+          <a class="button button--primary" href="./quizzes.html">
+            К списку квизов
+          </a>
+          <button class="button button--secondary" type="button">
+            Пройти снова
+          </button>
+        </div>
+      </div>
+    </template>
+
+    <script type="module" src="./js/pages/quiz.js"></script>
   </body>
 </html>

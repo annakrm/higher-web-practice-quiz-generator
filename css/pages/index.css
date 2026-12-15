@@ -1,0 +1,52 @@
+@import "../base/normalize.css";
+@import "../base/fonts/inter/index.css";
+@import "../base/fonts/mono/index.css";
+@import "../base/variables.css";
+@import "../base/base.css";
+
+@import "../components/header.css";
+@import "../components/button.css";
+@import "../components/uploaderForm.css";
+@import "../components/toast.css";
+
+.content {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.uploader {
+  max-width: 752px;
+  width: 100%;
+  margin-top: 170px;
+}
+
+.uploader__title {
+  color: var(--color-text);
+  font-size: var(--font-size-2xl);
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.uploader__subtitle {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-md);
+  line-height: 1.5;
+}
+
+@media (max-width: 1200px) {
+  .uploader {
+    margin-top: 98px;
+  }
+}
+
+@media (max-width: 440px) {
+  .uploader {
+    margin-top: 75px;
+  }
+  .uploader__title {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+  }
+}
