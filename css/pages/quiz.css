@@ -1,0 +1,123 @@
+@import "../base/normalize.css";
+@import "../base/fonts/inter/index.css";
+@import "../base/variables.css";
+@import "../base/base.css";
+
+@import "../components/header.css";
+@import "../components/button.css";
+@import "../components/footer.css";
+@import "../components/resultModal.css";
+@import "../components/questionForm.css";
+@import "../components/checkboxOption.css";
+@import "../components/radioOption.css";
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 752px;
+  width: 100%;
+}
+
+.content:has(.quiz__result-slot .result) {
+  flex: 1;
+}
+
+.quiz {
+  margin-top: 64px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-bottom: 170px;
+}
+
+.quiz__container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.quiz__header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.quiz__title {
+  color: var(--color-text);
+  font-size: var(--font-size-2xl);
+  line-height: 1.2;
+}
+
+.quiz__description {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-md);
+  line-height: 1.5;
+}
+
+.quiz__progress {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.quiz__step {
+  font-size: var(--font-size-md);
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.progress-bar {
+  height: 6px;
+  background-color: var(--color-border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress-bar__fill {
+  width: var(--progress, 0%);
+  height: 100%;
+  background-color: var(--color-primary);
+  transition: width 0.25s ease;
+}
+
+.quiz__form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.quiz__feedback {
+  color: var(--color-text);
+  font-size: var(--font-size-xs);
+  line-height: 1.4;
+}
+
+.quiz--hidden,
+.button--hidden {
+  display: none;
+}
+
+@media (max-width: 1200px) {
+  .quiz {
+    margin-top: 48px 0 0 0;
+  }
+}
+
+@media (max-width: 440px) {
+  .quiz {
+    margin-bottom: 24px;
+    margin-top: 24px;
+  }
+  .quiz__form {
+    gap: 16px;
+  }
+  .quiz__title {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+  }
+  .quiz__container {
+    gap: 16px;
+  }
+}

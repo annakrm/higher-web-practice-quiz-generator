@@ -1,0 +1,38 @@
+.option input[type="radio"] {
+  -webkit-appearance: none;
+  appearance: none;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  background-image: url("../../assets/radio_default.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  cursor: pointer;
+}
+
+.option input[type="radio"]:checked {
+  background-image: url("../../assets/radio_checked.svg");
+}
+
+.option.option--correct input[type="radio"] {
+  background-image: url("../../assets/radio_correct_outline.svg");
+}
+
+.option.option--correct input[type="radio"]:checked {
+  background-image: url("../../assets/radio_correct.svg");
+}
+
+.option.option--incorrect input[type="radio"],
+.option.option--incorrect input[type="radio"]:checked {
+  background-image: url("../../assets/radio_incorrect.svg");
+}
+
+.option.option--neutral input[type="radio"],
+.option.option--neutral input[type="radio"]:checked {
+  background-image: url("../../assets/radio_disabled.svg");
+}

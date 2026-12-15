@@ -1,0 +1,26 @@
+:root {
+  --font-sans: "Inter", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono:
+    "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    monospace;
+
+  --color-primary: #3b82f6;
+  --color-bg: #f9fafb;
+  --color-surface: #ffffff;
+  --color-text: #111827;
+  --color-text-muted: #6b7280;
+  --color-error: #ef4444;
+  --color-success: #10b981;
+  --color-border: #e5e7eb;
+  --color-error-bg: #fef6f6;
+
+  --shadow-e1: 0 2px 8px 0 rgba(0, 0, 0, 0.1);
+  --shadow-e2: 0 8px 24px 0 rgba(0, 0, 0, 0.14);
+
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 32px;
+}
